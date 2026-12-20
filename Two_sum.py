@@ -7,26 +7,19 @@ def two_sum(nums, target):
                     candidato_2 = j
                     return [candidato, candidato_2]
     
-
-nums = [2,6,4,8,5]
-target = 9
-
-resultado = two_sum(nums, target)
-print(resultado)
-                
                 
                 
 # Otro método
 
 def two_sums(nums, target):
-    
-    vistos = {}
-    
+    diccionario = {}
     for i in range(len(nums)):
-        resto = target - nums[i]
-        if resto in vistos:
-            return [vistos[resto], i]
-        vistos[nums[i]] = i
-        
+        restante = target - nums[i]
+        if restante in diccionario:
+            return [i, diccionario[restante]]
+        diccionario[nums[i]] = i
+nums = [2,6,4,8,5]
+target = 9
+
 resultado = two_sums(nums, target)
 print(resultado)
